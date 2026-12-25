@@ -9,6 +9,26 @@ const bytes=p=>fs.readFileSync(path.join(root,p));
 const text=p=>bytes(p).toString("utf8");
 const json=p=>JSON.parse(text(p));
 const samples=["concept","article","workflow","code","codebase","renderer"];
+// The renderer embeds one PNG. Different zlib versions can encode the same
+// pixels differently. Everything outside that one payload must still match.
+function verifySvg(actual,expected,name) {
+  if(actual===expected) return;
+  const payload=/href="data:image\/png;base64,([A-Za-z0-9+/]+={0,2})"/;
+  const a=payload.exec(actual), b=payload.exec(expected);
+  assert(a && b && a.index===b.index && actual.replace(payload,'')===expected.replace(payload,''),
+    name+" SVG mismatch");
+
+  const {decode}=require("./render/png.mjs");
+  function unpack(encoded) {
+    const png=Buffer.from(encoded,"base64");
+    assert(png.toString("base64")===encoded,name+" invalid base64");
+    return decode(png);
+  }
+  const x=unpack(a[1]), y=unpack(b[1]);
+  assert(x.w===y.w && x.h===y.h && x.channels===y.channels,name+" embedded PNG format changed");
+  assert(x.raw.equals(y.raw),name+" embedded PNG pixels changed");
+}
+
 function verify(args) {
   const [major,minor]=process.versions.node.split(".").map(Number);
   assert(major>=23||major===22&&minor>=13||major===20&&minor>=19,"Use Node 20.19.x or 22.13+");
@@ -66,7 +86,7 @@ function verify(args) {
     for(const [filename,art] of [["illustration.svg",plate],["labels.svg",null]]){
       const actual=svg(result,art);
       assert(!/<text\b|font-family|@font-face/.test(actual));
-      assert.equal(actual===text(dir+filename).replaceAll("\r\n","\n"),true,name+" SVG mismatch");
+      verifySvg(actual,text(dir+filename).replaceAll("\r\n","\n"),name+"/"+filename);
     }
     const baked=decode(bytes(dir+"illustration.png")),fresh=decode(render(stylePlate(plate,result.style,result.face),result.items));
     assert.equal(baked.w,2048);assert.equal(baked.h,1152);
@@ -86,4 +106,7 @@ function verify(args) {
   if(run.error) throw run.error;
   process.exitCode=run.status??1;
 }
-try {verify(process.argv.slice(2))}catch(err){console.error("Verification failed:",err.message);process.exitCode=1}
+module.exports={verifySvg};
+if(require.main===module) {
+  try {verify(process.argv.slice(2))}catch(err){console.error("Verification failed:",err.message);process.exitCode=1}
+}
