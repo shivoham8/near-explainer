@@ -3,6 +3,8 @@ const {test}=require("node:test");
 const assert=require("node:assert/strict");
 const path=require("node:path"),fs=require("node:fs");
 const {spawnSync}=require("node:child_process");
+const {deflateSync,crc32}=require("node:zlib");
+const {verifySvg}=require("../scripts/verify.cjs");
 const {build,svg}=require("../scripts/annotate.cjs");
 const {lettering}=require("../scripts/render/lettering.mjs");
 const {compose}=require("../scripts/render/scene.mjs");
@@ -84,4 +86,48 @@ test("SVG has only portable paths with accessible original text",()=>{
 test("PNG rasterizer rejects corrupt input before painting",()=>{
   const b=read("code.png");b[b.length-6]^=1;
   assert.throws(()=>decode(b),/checksum/);
+});
+
+// Encode the same two RGB pixels at different compression levels on any host.
+function sampleSvg(level,red=100) {
+  function chunk(type,body) {
+    const bytes=Buffer.alloc(body.length+12);
+    bytes.writeUInt32BE(body.length);
+    bytes.write(type,4);
+    body.copy(bytes,8);
+    bytes.writeUInt32BE(crc32(bytes.subarray(4,-4)),bytes.length-4);
+    return bytes;
+  }
+  const png=Buffer.concat([
+    Buffer.from("89504e470d0a1a0a","hex"),
+    chunk("IHDR",Buffer.from([0,0,0,2,0,0,0,1,8,2,0,0,0])),
+    chunk("IDAT",deflateSync(Buffer.from([0,red,50,25,0,0,0]),{level})),
+    chunk("IEND",Buffer.alloc(0))
+  ]);
+  return svg({style:"zine",items:[]},png);
+}
+
+test("SVG verification accepts different compression of identical pixels",()=>{
+  const a=sampleSvg(0), b=sampleSvg(9);
+  assert(a!==b);
+  verifySvg(a,b,"art");
+});
+test("SVG verification rejects a one-channel change in one pixel",()=>{
+  assert.throws(()=>verifySvg(sampleSvg(0),sampleSvg(9,101),"art"),/pixels changed/);
+});
+test("SVG verification keeps markup and standalone label layers exact",()=>{
+  const a=sampleSvg(0), b=sampleSvg(9);
+  assert.throws(()=>verifySvg(a,b.replace('width="1600"','width="1599"'),"art"),/SVG mismatch/);
+  assert.throws(()=>verifySvg(a,b.replace(/<image[^>]+>/,""),"art"),/SVG mismatch/);
+  const labels=read("results/concept/labels.svg").toString();
+  assert.throws(()=>verifySvg(labels,labels.replace("<title>","<title>changed "),"labels"),/SVG mismatch/);
+});
+test("SVG verification rejects corrupt embedded PNGs",()=>{
+  const a=sampleSvg(0);
+  const broken=a.replace(/base64,([^"]+)/,(_,data)=>{
+    const png=Buffer.from(data,"base64");
+    png[png.length-1]^=1;
+    return "base64,"+png.toString("base64");
+  });
+  assert.throws(()=>verifySvg(a,broken,"art"),/checksum/);
 });
