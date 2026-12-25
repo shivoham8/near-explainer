@@ -1,0 +1,40 @@
+{
+  "mode": "article",
+  "terms": {
+    "read": {
+      "text": "Read a page",
+      "anchor": [
+        211,
+        381
+      ]
+    },
+    "review": {
+      "text": "Revisit your notes",
+      "anchor": [
+        683,
+        496
+      ]
+    },
+    "grow": {
+      "text": "Ideas grow",
+      "anchor": [
+        1172,
+        309
+      ]
+    },
+    "time": {
+      "text": "A little each day"
+    }
+  },
+  "edges": [
+    {
+      "from": "read",
+      "to": "review"
+    },
+    {
+      "from": "review",
+      "to": "grow"
+    }
+  ],
+  "topic": "Reviewing notes"
+}

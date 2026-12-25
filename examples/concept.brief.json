@@ -1,0 +1,39 @@
+{
+  "mode": "concept",
+  "terms": {
+    "request": {
+      "text": "Book requested",
+      "anchor": [
+        185,
+        434
+      ]
+    },
+    "cache": {
+      "text": "Cache hit",
+      "anchor": [
+        519,
+        429
+      ]
+    },
+    "near": {
+      "text": "Copy within reach"
+    },
+    "shelf": {
+      "text": "Main collection",
+      "anchor": [
+        1295,
+        439
+      ]
+    },
+    "skip": {
+      "text": "No trip needed"
+    }
+  },
+  "edges": [
+    {
+      "from": "request",
+      "to": "cache"
+    }
+  ],
+  "topic": "Cache hit"
+}

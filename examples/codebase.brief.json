@@ -1,0 +1,86 @@
+{
+  "mode": "codebase",
+  "terms": {
+    "submit": {
+      "text": "submit.mjs",
+      "anchor": [
+        273,
+        439
+      ],
+      "node": "N0",
+      "file": true
+    },
+    "login": {
+      "text": "login.mjs",
+      "anchor": [
+        790,
+        438
+      ],
+      "node": "N1",
+      "file": true
+    },
+    "views": {
+      "text": "views.mjs",
+      "anchor": [
+        1292,
+        433
+      ],
+      "node": "N2",
+      "file": true
+    },
+    "fn": {
+      "text": "finishLogin",
+      "anchor": null,
+      "at": [
+        "submit.mjs",
+        1
+      ]
+    },
+    "home": {
+      "text": "openHome",
+      "anchor": null,
+      "at": [
+        "login.mjs",
+        1
+      ]
+    },
+    "err": {
+      "text": "showError",
+      "anchor": null,
+      "at": [
+        "login.mjs",
+        1
+      ]
+    },
+    "key": {
+      "text": "Arrows show imports"
+    }
+  },
+  "edges": [
+    {
+      "from": "submit",
+      "to": "login",
+      "at": "submit.mjs:L1"
+    },
+    {
+      "from": "login",
+      "to": "views",
+      "at": "login.mjs:L1"
+    }
+  ],
+  "trace": {
+    "mode": "imports",
+    "entry": "",
+    "files": [
+      "submit.mjs",
+      "login.mjs",
+      "views.mjs"
+    ],
+    "sha256": {
+      "submit.mjs": "e6105e506477e59b8484e3369b0b8c3b0c542d986199072e2b520da4274f8136",
+      "login.mjs": "fa5bf1b699288a85281a42e07526aa95854354e59340273b0b649fa668528be9",
+      "views.mjs": "9dc2483fcf3be5bbe2016afac870893f7096bcc6499f5f4f452f1147360b5fbf"
+    }
+  },
+  "topic": "Module imports"
+}

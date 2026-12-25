@@ -1,0 +1,80 @@
+{
+  "mode": "codebase",
+  "terms": {
+    "scene": {
+      "text": "scene.mjs",
+      "file": true,
+      "node": "N0",
+      "anchor": [
+        273,
+        439
+      ]
+    },
+    "type": {
+      "text": "lettering.mjs",
+      "file": true,
+      "node": "N1",
+      "anchor": [
+        790,
+        438
+      ]
+    },
+    "glyphs": {
+      "text": "ink/alphabet.mjs",
+      "file": true,
+      "node": "N4",
+      "anchor": [
+        1292,
+        433
+      ]
+    },
+    "fn": {
+      "text": "drawLabel",
+      "at": [
+        "scene.mjs",
+        1
+      ]
+    },
+    "set": {
+      "text": "alphabet",
+      "at": [
+        "lettering.mjs",
+        1
+      ]
+    },
+    "key": {
+      "text": "Label imports only"
+    }
+  },
+  "edges": [
+    {
+      "from": "scene",
+      "to": "type",
+      "at": "scene.mjs:L1"
+    },
+    {
+      "from": "type",
+      "to": "glyphs",
+      "at": "lettering.mjs:L1"
+    }
+  ],
+  "trace": {
+    "mode": "imports",
+    "entry": "",
+    "files": [
+      "scene.mjs",
+      "lettering.mjs",
+      "expressions.mjs",
+      "ink/paths.mjs",
+      "ink/alphabet.mjs"
+    ],
+    "sha256": {
+      "scene.mjs": "99d9d3520d7dd1b5c4980c74ac414c367c833fa9acfe59f7b962b1adc0bd208e",
+      "lettering.mjs": "3eb53330fe5bb3968c721cbae011e1f47c86ffd7b74a6bd48e940a6a435d9f1b",
+      "expressions.mjs": "7ca4074771626dcd0981012d037c2ccd646b94bc435130f2f4b58ff83f8cf767",
+      "ink/paths.mjs": "ea690ddf56a40301cb37c5969e40d0e1a1c830ef4bf3eb862e239532b3f396d0",
+      "ink/alphabet.mjs": "9d626ff62defbfef538d7a3c8ef1f9f8c19c5dab26944647097e9e12675d7662"
+    }
+  },
+  "topic": "Lettering dependencies"
+}

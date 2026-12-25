@@ -1,0 +1,4 @@
+flowchart TD
+  A["Request a book"] --> B{"Copy in cache?"}
+  B -->|Yes| C["Use the nearby copy"]
+  B -->|No| D["Fetch from the collection"]

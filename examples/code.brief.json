@@ -1,0 +1,86 @@
+{
+  "mode": "code",
+  "terms": {
+    "fn": {
+      "text": "finishLogin(user)",
+      "anchor": [
+        185,
+        326
+      ],
+      "node": "N0",
+      "at": [
+        "login.mjs",
+        3
+      ]
+    },
+    "empty": {
+      "text": "null"
+    },
+    "test": {
+      "text": "if (user)",
+      "anchor": [
+        752,
+        452
+      ],
+      "node": "N1",
+      "at": [
+        "login.mjs",
+        4
+      ]
+    },
+    "branch": {
+      "text": "Falsy"
+    },
+    "show": {
+      "text": "showError()",
+      "anchor": [
+        1250,
+        370
+      ],
+      "node": "N3",
+      "at": [
+        "login.mjs",
+        7
+      ]
+    },
+    "report": {
+      "text": "Sign in failed",
+      "anchor": null,
+      "at": [
+        "views.mjs",
+        6
+      ]
+    },
+    "return": {
+      "text": "Login screen"
+    }
+  },
+  "edges": [
+    {
+      "from": "fn",
+      "to": "test",
+      "at": "login.mjs:L4"
+    },
+    {
+      "from": "test",
+      "to": "show",
+      "at": "login.mjs:L7",
+      "branch": "falsy"
+    }
+  ],
+  "trace": {
+    "mode": "steps",
+    "entry": "login.mjs#finishLogin",
+    "files": [
+      "submit.mjs",
+      "login.mjs",
+      "views.mjs"
+    ],
+    "sha256": {
+      "submit.mjs": "e6105e506477e59b8484e3369b0b8c3b0c542d986199072e2b520da4274f8136",
+      "login.mjs": "fa5bf1b699288a85281a42e07526aa95854354e59340273b0b649fa668528be9",
+      "views.mjs": "9dc2483fcf3be5bbe2016afac870893f7096bcc6499f5f4f452f1147360b5fbf"
+    }
+  },
+  "topic": "Error walkthrough"
+}

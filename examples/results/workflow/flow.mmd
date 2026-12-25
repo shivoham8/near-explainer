@@ -1,0 +1,10 @@
+flowchart TD
+  N0["submitLogin - submit.mjs:L4"]
+  N1["finishLogin - login.mjs:L3"]
+  N2{"user - login.mjs:L4"}
+  N3["openHome - views.mjs:L1"]
+  N4["showError - views.mjs:L5"]
+  N0 --> N1
+  N1 --> N2
+  N2 -->|truthy| N3
+  N2 -->|falsy| N4

@@ -1,0 +1,24 @@
+{
+  "mode": "imports",
+  "diagram": "flowchart TD\n  N0[\"submit.mjs\"]\n  N1[\"login.mjs\"]\n  N2[\"views.mjs\"]\n  N0 --> N1\n  N1 --> N2",
+  "evidence": [
+    {
+      "from": "N0",
+      "to": "N1",
+      "at": "submit.mjs:L1",
+      "branch": ""
+    },
+    {
+      "from": "N1",
+      "to": "N2",
+      "at": "login.mjs:L1",
+      "branch": ""
+    }
+  ],
+  "unresolved": [],
+  "sha256": {
+    "submit.mjs": "e6105e506477e59b8484e3369b0b8c3b0c542d986199072e2b520da4274f8136",
+    "login.mjs": "fa5bf1b699288a85281a42e07526aa95854354e59340273b0b649fa668528be9",
+    "views.mjs": "9dc2483fcf3be5bbe2016afac870893f7096bcc6499f5f4f452f1147360b5fbf"
+  }
+}

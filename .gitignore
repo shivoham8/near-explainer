@@ -1,0 +1,22 @@
+# Local dependencies, output and editor state
+node_modules/
+dist/
+coverage/
+scratch/
+concept-preview/
+*.zip
+*.log
+*.tmp
+*.pyc
+__pycache__/
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+

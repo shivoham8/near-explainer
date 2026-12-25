@@ -1,0 +1,46 @@
+name: Verify Near Explainer
+"on":
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        node: [22, 24]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - name: Audit source and build the install ZIP
+        run: |
+          python -B tools/package.py --check
+          python -B tools/package.py --output "$RUNNER_TEMP/skill.zip"
+          python -m zipfile -e "$RUNNER_TEMP/skill.zip" "$RUNNER_TEMP/extracted"
+      - name: Verify bundled examples without dependencies
+        run: node scripts/verify.cjs
+      - name: Prepare the compiler outside the source tree
+        working-directory: ${{ runner.temp }}
+        run: |
+          npm install --prefix compiler --ignore-scripts --no-audit --no-fund --no-save --package-lock=false typescript@6.0.3
+      - name: Run tests against the extracted skill
+        working-directory: ${{ runner.temp }}/extracted/near-explainer
+        env:
+          TS: ${{ runner.temp }}/compiler/node_modules/typescript/lib/typescript.js
+        run: node scripts/verify.cjs --full "$RUNNER_TEMP"

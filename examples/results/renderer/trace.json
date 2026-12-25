@@ -1,0 +1,50 @@
+{
+  "mode": "imports",
+  "diagram": "flowchart TD\n  N0[\"scene.mjs\"]\n  N1[\"lettering.mjs\"]\n  N2[\"expressions.mjs\"]\n  N3[\"ink/paths.mjs\"]\n  N4[\"ink/alphabet.mjs\"]\n  N0 --> N1\n  N0 --> N2\n  N0 --> N3\n  N1 --> N4\n  N1 --> N3\n  N2 --> N3",
+  "evidence": [
+    {
+      "from": "N0",
+      "to": "N1",
+      "at": "scene.mjs:L1",
+      "branch": ""
+    },
+    {
+      "from": "N0",
+      "to": "N2",
+      "at": "scene.mjs:L2",
+      "branch": ""
+    },
+    {
+      "from": "N0",
+      "to": "N3",
+      "at": "scene.mjs:L3",
+      "branch": ""
+    },
+    {
+      "from": "N1",
+      "to": "N4",
+      "at": "lettering.mjs:L1",
+      "branch": ""
+    },
+    {
+      "from": "N1",
+      "to": "N3",
+      "at": "lettering.mjs:L2",
+      "branch": ""
+    },
+    {
+      "from": "N2",
+      "to": "N3",
+      "at": "expressions.mjs:L1",
+      "branch": ""
+    }
+  ],
+  "unresolved": [],
+  "sha256": {
+    "scene.mjs": "99d9d3520d7dd1b5c4980c74ac414c367c833fa9acfe59f7b962b1adc0bd208e",
+    "lettering.mjs": "3eb53330fe5bb3968c721cbae011e1f47c86ffd7b74a6bd48e940a6a435d9f1b",
+    "expressions.mjs": "7ca4074771626dcd0981012d037c2ccd646b94bc435130f2f4b58ff83f8cf767",
+    "ink/paths.mjs": "ea690ddf56a40301cb37c5969e40d0e1a1c830ef4bf3eb862e239532b3f396d0",
+    "ink/alphabet.mjs": "9d626ff62defbfef538d7a3c8ef1f9f8c19c5dab26944647097e9e12675d7662"
+  }
+}

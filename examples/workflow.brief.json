@@ -1,0 +1,123 @@
+{
+  "mode": "workflow",
+  "terms": {
+    "start": {
+      "text": "submitLogin(user)",
+      "anchor": [
+        288,
+        434
+      ],
+      "node": "N0",
+      "at": [
+        "submit.mjs",
+        4
+      ]
+    },
+    "input": {
+      "text": "user or null"
+    },
+    "finish": {
+      "text": "finishLogin(user)",
+      "anchor": [
+        602,
+        245
+      ],
+      "node": "N1",
+      "at": [
+        "login.mjs",
+        3
+      ]
+    },
+    "decision": {
+      "text": "if (user)",
+      "anchor": [
+        747,
+        505
+      ],
+      "node": "N2",
+      "at": [
+        "login.mjs",
+        4
+      ]
+    },
+    "yes": {
+      "text": "User found"
+    },
+    "home": {
+      "text": "openHome(user)",
+      "anchor": [
+        1245,
+        362
+      ],
+      "node": "N3",
+      "at": [
+        "views.mjs",
+        1
+      ]
+    },
+    "no": {
+      "text": "No user"
+    },
+    "error": {
+      "text": "showError()",
+      "anchor": [
+        1260,
+        641
+      ],
+      "node": "N4",
+      "at": [
+        "views.mjs",
+        5
+      ]
+    },
+    "message": {
+      "text": "Sign in failed",
+      "anchor": null,
+      "at": [
+        "views.mjs",
+        6
+      ]
+    }
+  },
+  "edges": [
+    {
+      "from": "start",
+      "to": "finish",
+      "at": "submit.mjs:L5"
+    },
+    {
+      "from": "finish",
+      "to": "decision",
+      "at": "login.mjs:L4",
+      "branch": "",
+      "tone": "ink"
+    },
+    {
+      "from": "decision",
+      "to": "home",
+      "at": "login.mjs:L5",
+      "branch": "truthy"
+    },
+    {
+      "from": "decision",
+      "to": "error",
+      "at": "login.mjs:L7",
+      "branch": "falsy"
+    }
+  ],
+  "trace": {
+    "mode": "flow",
+    "entry": "submit.mjs#submitLogin",
+    "files": [
+      "submit.mjs",
+      "login.mjs",
+      "views.mjs"
+    ],
+    "sha256": {
+      "submit.mjs": "e6105e506477e59b8484e3369b0b8c3b0c542d986199072e2b520da4274f8136",
+      "login.mjs": "fa5bf1b699288a85281a42e07526aa95854354e59340273b0b649fa668528be9",
+      "views.mjs": "9dc2483fcf3be5bbe2016afac870893f7096bcc6499f5f4f452f1147360b5fbf"
+    }
+  },
+  "topic": "Login branches"
+}

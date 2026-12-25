@@ -1,0 +1,195 @@
+{
+  "brief": "workflow.brief.json",
+  "art": "rail.png",
+  "labels": [
+    {
+      "id": "start",
+      "x": 275,
+      "y": 240,
+      "width": 396,
+      "size": 42,
+      "angle": -3,
+      "tone": "ink"
+    },
+    {
+      "id": "input",
+      "x": 280,
+      "y": 305,
+      "width": 205,
+      "size": 35,
+      "angle": -2,
+      "tone": "note"
+    },
+    {
+      "id": "finish",
+      "x": 697,
+      "y": 197,
+      "width": 369,
+      "size": 42,
+      "angle": -3,
+      "tone": "ink"
+    },
+    {
+      "id": "decision",
+      "x": 700,
+      "y": 337,
+      "width": 198,
+      "size": 38,
+      "angle": -2,
+      "tone": "ink"
+    },
+    {
+      "id": "yes",
+      "x": 1006,
+      "y": 269,
+      "width": 230,
+      "size": 40,
+      "angle": -4,
+      "tone": "note"
+    },
+    {
+      "id": "home",
+      "x": 1283,
+      "y": 100,
+      "width": 358,
+      "size": 45,
+      "angle": -2,
+      "tone": "ink"
+    },
+    {
+      "id": "no",
+      "x": 1018,
+      "y": 547,
+      "width": 176,
+      "size": 39,
+      "angle": 3,
+      "tone": "error"
+    },
+    {
+      "id": "error",
+      "x": 1336,
+      "y": 765,
+      "width": 272,
+      "size": 43,
+      "angle": -2,
+      "tone": "ink"
+    },
+    {
+      "id": "message",
+      "x": 1332,
+      "y": 826,
+      "width": 306,
+      "size": 39,
+      "angle": -1,
+      "tone": "error"
+    }
+  ],
+  "arrows": [
+    {
+      "from": "start",
+      "to": "finish",
+      "points": [
+        [
+          407,
+          406
+        ],
+        [
+          484,
+          301
+        ],
+        [
+          569,
+          259
+        ]
+      ]
+    },
+    {
+      "from": "finish",
+      "to": "decision",
+      "points": [
+        [
+          687,
+          382
+        ],
+        [
+          732,
+          423
+        ],
+        [
+          736,
+          473
+        ]
+      ]
+    },
+    {
+      "from": "decision",
+      "to": "home",
+      "points": [
+        [
+          794,
+          420
+        ],
+        [
+          895,
+          289
+        ],
+        [
+          1127,
+          317
+        ]
+      ]
+    },
+    {
+      "from": "decision",
+      "to": "error",
+      "points": [
+        [
+          834,
+          570
+        ],
+        [
+          930,
+          744
+        ],
+        [
+          1161,
+          716
+        ]
+      ]
+    }
+  ],
+  "avoid": [
+    [
+      167,
+      330,
+      394,
+      499
+    ],
+    [
+      1154,
+      128,
+      1457,
+      387
+    ],
+    [
+      1182,
+      554,
+      1457,
+      690
+    ]
+  ],
+  "face": {
+    "variant": "focused",
+    "x": 547.51,
+    "y": 643.01,
+    "angle": -14,
+    "scale": 1.048
+  },
+  "character": [
+    448,
+    553,
+    668,
+    837
+  ],
+  "callout": "finish"
+}

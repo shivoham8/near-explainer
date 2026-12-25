@@ -1,0 +1,4 @@
+interface:
+  display_name: "Near Explainer"
+  short_description: "Draw annotated explanations with Near in black ink"
+  default_prompt: "Use $near-explainer to illustrate this idea or workflow. Use the hooded character with white rim separation. Honor the requested visual style or choose by topic. Match the expression to the action and include source citations and Mermaid when applicable."

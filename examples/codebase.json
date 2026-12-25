@@ -1,0 +1,122 @@
+{
+  "brief": "codebase.brief.json",
+  "art": "codebase.png",
+  "labels": [
+    {
+      "id": "submit",
+      "x": 277,
+      "y": 237,
+      "width": 269,
+      "size": 46,
+      "angle": -3,
+      "tone": "ink"
+    },
+    {
+      "id": "login",
+      "x": 792,
+      "y": 237,
+      "width": 250,
+      "size": 46,
+      "angle": -1,
+      "tone": "ink"
+    },
+    {
+      "id": "views",
+      "x": 1313,
+      "y": 219,
+      "width": 260,
+      "size": 46,
+      "angle": 2,
+      "tone": "ink"
+    },
+    {
+      "id": "fn",
+      "x": 529,
+      "y": 318,
+      "width": 258,
+      "size": 41,
+      "angle": -3,
+      "tone": "note"
+    },
+    {
+      "id": "home",
+      "x": 1035,
+      "y": 279,
+      "width": 205,
+      "size": 38,
+      "angle": 1,
+      "tone": "note"
+    },
+    {
+      "id": "err",
+      "x": 1035,
+      "y": 338,
+      "width": 206,
+      "size": 38,
+      "angle": -2,
+      "tone": "note"
+    },
+    {
+      "id": "key",
+      "x": 810,
+      "y": 814,
+      "width": 493,
+      "size": 43,
+      "angle": -1,
+      "tone": "ink"
+    }
+  ],
+  "arrows": [
+    {
+      "from": "submit",
+      "to": "login",
+      "points": [
+        [
+          410,
+          388
+        ],
+        [
+          528,
+          343
+        ],
+        [
+          652,
+          393
+        ]
+      ]
+    },
+    {
+      "from": "login",
+      "to": "views",
+      "points": [
+        [
+          928,
+          391
+        ],
+        [
+          1046,
+          350
+        ],
+        [
+          1150,
+          390
+        ]
+      ]
+    }
+  ],
+  "avoid": [],
+  "face": {
+    "variant": "focused",
+    "x": 559.17,
+    "y": 517.96,
+    "angle": 1,
+    "scale": 1.086
+  },
+  "character": [
+    456,
+    422,
+    670,
+    717
+  ],
+  "callout": "login"
+}

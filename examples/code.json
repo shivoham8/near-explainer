@@ -1,0 +1,135 @@
+{
+  "brief": "code.brief.json",
+  "art": "code.png",
+  "labels": [
+    {
+      "id": "fn",
+      "x": 775,
+      "y": 140,
+      "width": 424,
+      "size": 46,
+      "angle": -2,
+      "tone": "ink"
+    },
+    {
+      "id": "empty",
+      "x": 222,
+      "y": 168,
+      "width": 135,
+      "size": 46,
+      "angle": -5,
+      "tone": "note"
+    },
+    {
+      "id": "test",
+      "x": 750,
+      "y": 301,
+      "width": 214,
+      "size": 46,
+      "angle": -3,
+      "tone": "ink"
+    },
+    {
+      "id": "branch",
+      "x": 1005,
+      "y": 357,
+      "width": 146,
+      "size": 40,
+      "angle": -4,
+      "tone": "error"
+    },
+    {
+      "id": "show",
+      "x": 1263,
+      "y": 220,
+      "width": 301,
+      "size": 46,
+      "angle": 2,
+      "tone": "ink"
+    },
+    {
+      "id": "report",
+      "x": 1260,
+      "y": 756,
+      "width": 328,
+      "size": 43,
+      "angle": -2,
+      "tone": "error"
+    },
+    {
+      "id": "return",
+      "x": 1260,
+      "y": 829,
+      "width": 310,
+      "size": 40,
+      "angle": 1,
+      "tone": "note"
+    }
+  ],
+  "arrows": [
+    {
+      "from": "fn",
+      "to": "test",
+      "points": [
+        [
+          360,
+          394
+        ],
+        [
+          475,
+          348
+        ],
+        [
+          604,
+          401
+        ]
+      ]
+    },
+    {
+      "from": "test",
+      "to": "show",
+      "points": [
+        [
+          939,
+          461
+        ],
+        [
+          1008,
+          430
+        ],
+        [
+          1102,
+          451
+        ]
+      ]
+    }
+  ],
+  "avoid": [
+    [
+      130,
+      210,
+      315,
+      530
+    ],
+    [
+      1150,
+      289,
+      1370,
+      466
+    ]
+  ],
+  "face": {
+    "variant": "confused",
+    "x": 444.73,
+    "y": 514.66,
+    "angle": -14,
+    "scale": 1.145
+  },
+  "character": [
+    336,
+    417,
+    576,
+    727
+  ],
+  "callout": "fn"
+}

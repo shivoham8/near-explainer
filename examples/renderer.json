@@ -1,0 +1,109 @@
+{
+  "brief": "renderer.brief.json",
+  "art": "codebase.png",
+  "labels": [
+    {
+      "id": "scene",
+      "x": 280,
+      "y": 218,
+      "width": 292,
+      "size": 43,
+      "angle": -3
+    },
+    {
+      "id": "type",
+      "x": 786,
+      "y": 224,
+      "width": 334,
+      "size": 41,
+      "angle": -1
+    },
+    {
+      "id": "glyphs",
+      "x": 1308,
+      "y": 214,
+      "width": 444,
+      "size": 39,
+      "angle": 2
+    },
+    {
+      "id": "fn",
+      "x": 526,
+      "y": 312,
+      "width": 222,
+      "size": 39,
+      "angle": -3,
+      "tone": "note"
+    },
+    {
+      "id": "set",
+      "x": 1037,
+      "y": 313,
+      "width": 201,
+      "size": 39,
+      "angle": 1,
+      "tone": "note"
+    },
+    {
+      "id": "key",
+      "x": 801,
+      "y": 815,
+      "width": 490,
+      "size": 40,
+      "angle": 0
+    }
+  ],
+  "arrows": [
+    {
+      "from": "scene",
+      "to": "type",
+      "points": [
+        [
+          410,
+          388
+        ],
+        [
+          528,
+          343
+        ],
+        [
+          652,
+          393
+        ]
+      ]
+    },
+    {
+      "from": "type",
+      "to": "glyphs",
+      "points": [
+        [
+          928,
+          391
+        ],
+        [
+          1046,
+          350
+        ],
+        [
+          1150,
+          390
+        ]
+      ]
+    }
+  ],
+  "avoid": [],
+  "face": {
+    "variant": "curious",
+    "x": 559.17,
+    "y": 517.96,
+    "angle": 1,
+    "scale": 1.086
+  },
+  "character": [
+    456,
+    422,
+    670,
+    717
+  ],
+  "callout": "type"
+}

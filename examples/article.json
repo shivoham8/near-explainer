@@ -1,0 +1,95 @@
+{
+  "brief": "article.brief.json",
+  "art": "article.png",
+  "labels": [
+    {
+      "id": "read",
+      "x": 203,
+      "y": 229,
+      "width": 303,
+      "size": 46,
+      "angle": -4,
+      "tone": "ink"
+    },
+    {
+      "id": "review",
+      "x": 752,
+      "y": 226,
+      "width": 415,
+      "size": 44,
+      "angle": -2,
+      "tone": "ink"
+    },
+    {
+      "id": "grow",
+      "x": 1274,
+      "y": 122,
+      "width": 295,
+      "size": 47,
+      "angle": 2,
+      "tone": "ink"
+    },
+    {
+      "id": "time",
+      "x": 706,
+      "y": 796,
+      "width": 402,
+      "size": 41,
+      "angle": -2,
+      "tone": "note"
+    }
+  ],
+  "arrows": [
+    {
+      "from": "read",
+      "to": "review",
+      "points": [
+        [
+          329,
+          388
+        ],
+        [
+          424,
+          313
+        ],
+        [
+          583,
+          397
+        ]
+      ]
+    },
+    {
+      "from": "review",
+      "to": "grow",
+      "points": [
+        [
+          804,
+          466
+        ],
+        [
+          869,
+          379
+        ],
+        [
+          956,
+          409
+        ]
+      ]
+    }
+  ],
+  "avoid": [],
+  "face": {
+    "variant": "curious",
+    "x": 416.73,
+    "y": 512.66,
+    "angle": -14,
+    "scale": 1.145
+  },
+  "character": [
+    308,
+    415,
+    548,
+    725
+  ],
+  "callout": "read"
+}
