@@ -50,7 +50,7 @@ Check every modified picture at full size and thumbnail size. Confirm hand conta
 ## Known limits
 
 - The skills CLI discovered Near locally and installed it for all five local agent targets. Claude.ai trials with an attached ZIP covered login and cache questions. Live activation across all six hosts, remote installation from GitHub and the full five-mode test plan remain pending.
-- Local verification covered macOS. Windows and Linux checks are configured for continuous integration and await hosted runs.
+- Hosted GitHub Actions verification passed on macOS, Ubuntu and Windows with Node.js 22 and 24. Each of the six jobs completed all 91 automated tests with zero failures and zero skipped tests. Local verification of the v1.0.0 release ZIP also passed on macOS with Node.js 26.13.1 and TypeScript 6.0.3.
 - [Source tracing](references/tracing.md) covers selected static JavaScript and TypeScript patterns. Dynamic behavior and other languages need manual review. The optional Graphify integration was checked with a synthetic index.
 - Automatic command-line styling uses English topic cues. A style switch preserves the underlying composition. Draw a new scene to change its layout. Unsupported lettering needs a written key.
 - Fresh illustrations can omit labels or simplify props. Check hand contact, captions and arrow meanings before sharing. See the [review checklist](references/review.md).
