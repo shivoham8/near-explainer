@@ -4,7 +4,7 @@
 
 Near turns your questions into plain-English explanations, hand-drawn illustrations and Mermaid diagrams.
 
-**Works with** Claude Code, Codex, Cursor, Windsurf, Gemini CLI and Claude.ai.
+**Designed for** Claude Code, Codex, Cursor, Windsurf, Gemini CLI and Claude.ai.
 
 ![Near takes a soup order to the kitchen and brings the response back to the diner](assets/api.png)
 
