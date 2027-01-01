@@ -87,11 +87,13 @@ examples/results/workflow/trace.json
 examples/workflow.brief.json
 examples/workflow.json
 references/annotations.md
+references/delivery.md
 references/drawing.md
 references/review.md
 references/tracing.md
 scripts/annotate.cjs
 scripts/check-index.cjs
+scripts/preview.cjs
 scripts/render/api.mjs
 scripts/render/expressions.mjs
 scripts/render/ink/alphabet.mjs
@@ -104,7 +106,10 @@ scripts/render/styles.mjs
 scripts/trace.cjs
 scripts/verify.cjs
 tests/annotations.test.cjs
+tests/behavior.test.cjs
+tests/delivery.test.cjs
 tests/editorial.test.cjs
+tests/explanation-cases.md
 tests/graph-index.json
 tests/identity.test.cjs
 tests/portable.test.cjs

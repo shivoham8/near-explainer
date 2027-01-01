@@ -2,9 +2,36 @@
 
 **Consistent character identity, flexible scene design.** Preserve Near’s swept hood, face opening, white rims, mittens and grounded boots. Choose the objects, composition and level of detail for the question. A single well-placed prop can explain more than a busy scene.
 
-## Illustration improvements
+## v1.1.0 — Explanations and delivery
 
-These are proposed changes for independent branches after the first release.
+Keep the existing installation name. Ship the comprehension and clarification guidance, subject-specific scenes, meaningful character roles, revised examples, editable outputs and offline PNG previews. Preserve text-only requests and simple answers. Record what the host actually selected, generated and displayed.
+
+Run the [final category sweep](tests/explanation-cases.md#final-category-sweep) on the candidate. Record untested cases honestly. Each release needs its own source and privacy review, reproducible archive, pull request, hosted checks, merge review and publication approval.
+
+## v1.1.1 — Seven follow-up checks and fixes
+
+Revisit all seven areas after v1.1.0. Carry forward failures and unresolved evidence. Repeat release safeguards for both versions.
+
+| Area | What to verify |
+| --- | --- |
+| R1 Discovery | Repeat ordinary prompts with and without project instructions. Check false activations separately. |
+| R2 Character | Have a reader identify how Near helps explain a step. Improve purely decorative poses. |
+| R3 Boundaries | Test ambiguous inputs, text-only, direct transformations, simple facts and blocked rendering. |
+| R4 Modes | Check all five modes in fresh chats, including source citations and error paths. |
+| R5 Documentation | Recheck installation, upgrades, rollback and limitations with first-time users. |
+| R6 Package | Repeat regressions, path and privacy checks, archive comparisons and extracted verification. |
+| R7 Delivery | Review the patch PR, all six CI jobs, merged revision, tag, release notes and downloadable files. |
+
+## v2.0.0 — Major quality milestone
+
+Aim for explanations that first-time readers can use to predict a result and explain why. Require evidence from readers and fresh topics before declaring the milestone complete. Track remaining limits openly.
+
+- **Visual quality** — Review five modes across all three styles at full size and thumbnail size. Check the details below.
+- **Adaptive illustrations** — Test single and progressive images, original compositions, different levels of expertise and content-driven dimensions. Address the annotation renderer's 16:9 base requirement.
+- **Accuracy** — Check facts, exceptions, Mermaid, citations, imports versus calls, branches, errors and unresolved behavior. Use real repositories only with explicit authorization.
+- **Host coverage** — Evaluate Codex, Claude Code, Claude.ai, Cursor, Windsurf and Gemini CLI separately. Check setup, discovery, generation, presentation, permissions, updates and removal. Include accessibility, language coverage, privacy, performance and real-reader feedback.
+
+### Visual review examples
 
 | Branch | Question to solve | How to review it |
 | --- | --- | --- |

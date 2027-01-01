@@ -1,11 +1,18 @@
 # Delivery checks
 
+Check the original wording and supplied sources again. Can you point to evidence for each specific claim about the user's situation? Label hypothetical examples clearly. If the requested subject or outcome has drifted, correct the explanation and the picture together. Then check whether the answer explains the question in the reader's terms. Could the reader describe the mechanism, predict the outcome of an example and identify any important exception? Correct misleading simplifications, define unfamiliar terms and remove filler. For text-only, simple facts and plans, respect the chosen scope and skip inapplicable rendering checks.
+
+Read the visual explanation once as a newcomer. Can you name the subject, follow the action, explain why it happens, connect the scene to the actual subject and describe the outcome? Check a series in order. If a label only names the answer, show the missing step in the artwork or explain it beside the picture. For instance, a label saying “cache hit” needs a visible match between the requested item and a usable saved copy.
+
+Before accepting a scene, cover the surrounding answer. Point to the visual evidence for each essential step. If the picture requires guessing, redraw the missing relationship or add a short on-image explanation. Remove elements that contribute nothing. Keep a single role for each actor or signal a change explicitly. If a metaphor and a literal view both appear, show the correspondence. Cover Near briefly. Which step, comparison or detail becomes harder to follow? If none does, give Near a relevant action or a precise pointing gesture without obscuring the evidence. Check the revised image again. If no visual inspection is available, report that limit.
+
+- In a login example, distinguish the issuer, app and API. Follow the same token from issuance to the access decision. Show what the user receives or why access stops.
+- In a gear comparison, identify the rear cog on the bicycle. With the same front ring and wheel, connect the larger rear cog to less pedal force for the same wheel torque and less distance per turn. Distinguish this from comparing wheel torque at equal chain pull. Do not imply the climb requires less work against gravity.
+
 1. Check that the reference, input and output destinations belong to this task. Keep a rollback copy. Do not install, publish or change a target project without permission.
-2. Inspect the base at full size. Check head size, expression, limbs and contact with the controlling object. Confirm readable physical cause and effect. Reject accidental lettering and stray marks.
+2. Inspect the base at full size. Check head size, expression, limbs and contact with the controlling object. Confirm the intended action, comparison or relationship is clear. Reject accidental lettering and stray marks.
 3. Compare the finished PNG and SVG with the brief. Check casing, labels, line references, spacing, arrowheads, clipping, overlaps and direction. Examine both a thumbnail and full size. Inspect all path labels and check that editable terms match their visible strokes.
 4. For technical work recheck every depicted relationship, branch and return value against the current source. Distinguish imports from calls. Parse Mermaid locally when possible. Never submit private source to a public diagram service.
 5. Ask what a reader could misunderstand from the picture alone. Correct misleading cues. If a picture shows only one branch, name that branch and include the other path in the walkthrough.
-6. Deliver each picture separately. Include the editable layer and a brief explanation when appropriate. List unresolved behavior, omitted checks and any substituted tooling. Preserve the requested language, count and mode.
-
-
-7. Compare the visible actor, prop and outcome with every noun in the caption. Check white separation at the wrist, elbow, grip and any prop crossing the torso. Verify the requested style and all citations again after the final render.
+6. Compare the visible actor, prop and outcome with every noun in the caption. Check white separation at the wrist, elbow, grip and any prop crossing the torso. Verify the requested style and all citations again after the final render.
+7. Account for each expected illustration. Check [delivery](delivery.md) for every file and verify the editable inputs remain accessible. Deliver each picture separately even when also offering a combined preview. Preserve requested language, count and mode. Report unresolved behavior, skipped checks and substitutions. Distinguish a verified file from a picture actually visible in the host.

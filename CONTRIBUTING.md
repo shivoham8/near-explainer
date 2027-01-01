@@ -47,10 +47,20 @@ node scripts/verify.cjs --full "$SCRATCH"
 
 Check every modified picture at full size and thumbnail size. Confirm hand contact, white separation, spelling, caption accuracy and arrow direction. Verify each source citation. Preserve honest failure cases and upstream credit.
 
+## Explanation and delivery evaluation
+
+Run the [fresh-chat cases](tests/explanation-cases.md) with an isolated candidate installation. Record which revision was actually loaded. The automated instruction checks guard written requirements. They cannot measure comprehension, activation or visibility in another application. Test the [offline preview](references/delivery.md) in a browser and open each original and editable file separately. Keep generated pages, manifests, local paths and transcripts outside the source tree.
+
+## Release review
+
+Use the [version plan](ROADMAP.md) and the [category sweep](tests/explanation-cases.md#final-category-sweep). Keep the package identifier `near-explainer`. Compare an ordinary installation with optional project guidance in separate sessions. A generated illustration in one control session and successful routed sessions show that both paths can work. They do not establish a reliable activation rate.
+
+Before tagging, review the exact diff, verify the extracted archive, compare two independent builds and check the six hosted jobs on the proposed revision. Rebuild from the merged commit and repeat the archive checks. Update the changelog status at release time. Use a new tag and asset, preserving earlier releases.
+
 ## Known limits
 
 - Direct GitHub installation and portable verification passed with Codex on macOS. Initial live testing demonstrated explicit illustration generation and automatic generation for some ordinary explanation requests. Consistent activation, inline image presentation and comprehensive cross-agent testing remain under evaluation.
-- Hosted GitHub Actions verification passed on macOS, Ubuntu and Windows with Node.js 22 and 24. Each of the six jobs completed all 91 automated tests with zero failures and zero skipped tests. Local verification of the v1.0.0 release ZIP also passed on macOS with Node.js 26.13.1 and TypeScript 6.0.3.
+- Hosted GitHub Actions verification passed on macOS, Ubuntu and Windows with Node.js 22 and 24. At the pre-preview baseline, each of the six jobs completed all 91 automated tests with zero failures and zero skipped tests. Local verification of the v1.0.0 release ZIP also passed on macOS with Node.js 26.13.1 and TypeScript 6.0.3.
 - [Source tracing](references/tracing.md) covers selected static JavaScript and TypeScript patterns. Dynamic behavior and other languages need manual review. The optional Graphify integration was checked with a synthetic index.
 - Automatic command-line styling uses English topic cues. A style switch preserves the underlying composition. Draw a new scene to change its layout. Unsupported lettering needs a written key.
 - Fresh illustrations can omit labels or simplify props. Check hand contact, captions and arrow meanings before sharing. See the [review checklist](references/review.md).
@@ -61,7 +71,7 @@ Use Python 3.10 or newer. The packaging helper reads the file list in `tools/pub
 
 ```sh
 python3 -B tools/package.py --check
-python3 -B tools/package.py --output "$SCRATCH/near-explainer-v1.0.0.zip"
+python3 -B tools/package.py --output "$SCRATCH/near-explainer-v1.1.0.zip"
 ```
 
 For a maintainer privacy pass, supply additional comma-separated terms in the environment variable `NEAR_BLOCKED_TERMS` on a trusted local machine. Keep private values out of configuration, logs and pull requests. Never run unreviewed contributions with confidential environment variables.

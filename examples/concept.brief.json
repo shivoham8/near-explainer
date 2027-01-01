@@ -2,38 +2,64 @@
   "mode": "concept",
   "terms": {
     "request": {
-      "text": "Book requested",
+      "text": "One support task",
       "anchor": [
-        185,
-        434
+        226,
+        452
       ]
     },
-    "cache": {
-      "text": "Cache hit",
+    "name": {
+      "text": "Inbox"
+    },
+    "task": {
+      "text": "Reply to a customer",
       "anchor": [
-        519,
-        429
+        475,
+        455
       ]
     },
-    "near": {
-      "text": "Copy within reach"
+    "title": {
+      "text": "Will AI take my job?"
     },
-    "shelf": {
-      "text": "Main collection",
-      "anchor": [
-        1295,
-        439
-      ]
+    "intro": {
+      "text": "A job includes many tasks. AI might help with some. What happens to the rest?"
     },
-    "skip": {
-      "text": "No trip needed"
+    "list": {
+      "text": "List your tasks"
+    },
+    "listA": {
+      "text": "A support agent reads emails,"
+    },
+    "listB": {
+      "text": "writes replies and settles disputes."
+    },
+    "draft": {
+      "text": "Draft a reply"
+    },
+    "draftA": {
+      "text": "AI can draft a response, but it"
+    },
+    "draftB": {
+      "text": "might promise the wrong refund."
+    },
+    "check": {
+      "text": "Check the facts"
+    },
+    "checkA": {
+      "text": "The agent checks the order and"
+    },
+    "checkB": {
+      "text": "refund policy before replying."
+    },
+    "result": {
+      "text": "Automating one task cannot tell you whether your whole job will disappear."
     }
   },
   "edges": [
     {
       "from": "request",
-      "to": "cache"
+      "to": "task"
     }
   ],
-  "topic": "Cache hit"
+  "topic": "AI and work"
 }

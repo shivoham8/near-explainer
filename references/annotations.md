@@ -39,19 +39,19 @@ Run with Node 20.19.x or 22.13+ and the absolute path to the skill folder in Z. 
 node "$Z/scripts/annotate.cjs" book.json output --png
 ```
 
-Each new folder contains labels.svg and illustration.svg with embedded art. Add --png for the finished 2048 × 1152 PNG. Both formats draw the same paths. Keep the JSON pair and base PNG to edit wording. The SVG contains named path groups with title metadata. Text is drawn as strokes, so it cannot be edited as ordinary typeset text.
+Each new folder contains labels.svg and illustration.svg with embedded art. Add --png for the finished 2048 × 1152 PNG. Both formats draw the same paths. The combined illustration.svg embeds the base. The transparent labels.svg contains only overlays. Keep the JSON pair and base PNG together in the approved output area to edit wording. The command does not copy these inputs. For a fresh scene prepare them there before rendering into a new child directory. Follow [delivery](delivery.md) to link the actual inputs and create an optional offline preview. The SVG contains named path groups with title metadata. Text is drawn as strokes, so it cannot be edited as ordinary typeset text.
 
 ## Input and portability
 
 Use a non-interlaced 8-bit RGB or RGBA base PNG at 16:9 up to 16 megapixels. Prefer 2048 × 1152. Keep it on white. The rasterizer uses nearest-neighbor sampling when dimensions differ. Supply a regular file in the layout directory. Change neither source files nor existing output folders.
 
-The original pen alphabet covers printable ASCII, curly apostrophe, middle dot, en and em dashes, and left and right arrows. Unknown characters stop export. Preserve exact unsupported identifiers in a written key with a numbered reference in the picture. Never transliterate a technical identifier without permission. No platform font or fallback is used.
+The original pen alphabet covers printable ASCII, curly apostrophe and double quotes, middle dot, en and em dashes, and left and right arrows. Unknown characters stop export. Preserve exact unsupported identifiers in a written key with a numbered reference in the picture. Never transliterate a technical identifier without permission. No platform font or fallback is used.
 
 Add an optional face object at the top level of the layout only when the artwork has an empty face. For example, use {"face":{"variant":"happy","x":226.36,"y":460.45,"scale":1.125,"angle":-14}} on the bundled concept plate. Coordinates locate the midpoint of the eyes. The variants are curious, happy, confused and focused. Omit variant for focused. Set simple to true to remove brow detail. Below scale 0.8 this happens automatically. Use scale 0.45 to 4 and angle within ±35 degrees. Check the fit visually. Omit face entirely for artwork with an existing expression. The labels overlay includes any face strokes.
 
 ## Style and clearance
 
-Set `topic` to a short description in the brief and `style` to `auto` (default), `metaphor`, `zine`, `logic` or the full name in SKILL.md. The command-line flag takes precedence. Automatic matching uses English cues and mode defaults. For other languages choose the matching key explicitly after interpreting the topic. Use clean black and white base art. The exporter warms paper in metaphor, adds a frame in zine and converts art and annotations to grayscale in logic. Keep the intended positions in the input art. Changing a flag cannot rearrange fixed artwork.
+Set `topic` to a short description in the brief and `style` to `auto` (default), `metaphor`, `zine`, `logic` or the full name in SKILL.md. The command-line flag takes precedence. Automatic matching uses English cues and mode defaults. For other languages choose the matching key explicitly after interpreting the topic. Use clean black and white base art. The exporter warms paper in metaphor, adds a frame in zine and converts art and annotations to grayscale in logic. Keep the intended positions in the input art. Changing a flag cannot rearrange fixed artwork. Use a specific style key when the teaching approach calls for it. A warm metaphor treatment can also show a literal example.
 
 Set layout `character` to the full figure rectangle [left,top,right,bottom] and use `avoid` for other occupied regions. Both block labels and connectors. Keep the expression inside the face. Set `callout` to one label ID to surround it with a speech bubble in zine. Reserve at least 20 extra units on each side, 16 above and 30 below. A crowded bubble fails explicitly. Separate scenes when necessary.
 

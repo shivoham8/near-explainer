@@ -4,38 +4,170 @@
   "labels": [
     {
       "id": "read",
-      "x": 203,
-      "y": 229,
-      "width": 303,
+      "x": 208,
+      "y": 263,
+      "width": 289,
       "size": 46,
-      "angle": -4,
-      "tone": "ink"
+      "tone": "note"
     },
     {
       "id": "review",
-      "x": 752,
-      "y": 226,
-      "width": 415,
-      "size": 44,
-      "angle": -2,
-      "tone": "ink"
+      "x": 774,
+      "y": 263,
+      "width": 452,
+      "size": 46,
+      "tone": "note"
     },
     {
       "id": "grow",
-      "x": 1274,
-      "y": 122,
-      "width": 295,
-      "size": 47,
-      "angle": 2,
+      "x": 1305,
+      "y": 263,
+      "width": 443,
+      "size": 46,
+      "tone": "note"
+    },
+    {
+      "id": "title",
+      "x": 949,
+      "y": 89,
+      "width": 1140,
+      "size": 57,
       "tone": "ink"
     },
     {
-      "id": "time",
-      "x": 706,
-      "y": 796,
-      "width": 402,
-      "size": 41,
-      "angle": -2,
+      "id": "sub",
+      "x": 800,
+      "y": 163,
+      "width": 1480,
+      "size": 35,
+      "tone": "ink"
+    },
+    {
+      "id": "label",
+      "x": 182,
+      "y": 350,
+      "width": 231,
+      "size": 38,
+      "tone": "flow"
+    },
+    {
+      "id": "desc",
+      "x": 163,
+      "y": 671,
+      "width": 271,
+      "size": 30,
+      "tone": "ink"
+    },
+    {
+      "id": "desc2",
+      "x": 172,
+      "y": 714,
+      "width": 253,
+      "size": 29,
+      "tone": "ink"
+    },
+    {
+      "id": "desc3",
+      "x": 172,
+      "y": 756,
+      "width": 239,
+      "size": 27,
+      "tone": "ink"
+    },
+    {
+      "id": "line1",
+      "x": 773,
+      "y": 406,
+      "width": 401,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "line2",
+      "x": 773,
+      "y": 462,
+      "width": 401,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "line3",
+      "x": 773,
+      "y": 518,
+      "width": 401,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "line4",
+      "x": 773,
+      "y": 574,
+      "width": 401,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "line5",
+      "x": 773,
+      "y": 630,
+      "width": 401,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "decision",
+      "x": 1305,
+      "y": 410,
+      "width": 414,
+      "size": 36,
+      "tone": "note"
+    },
+    {
+      "id": "owner",
+      "x": 1305,
+      "y": 482,
+      "width": 414,
+      "size": 36,
+      "tone": "ink"
+    },
+    {
+      "id": "deadline",
+      "x": 1305,
+      "y": 538,
+      "width": 414,
+      "size": 36,
+      "tone": "ink"
+    },
+    {
+      "id": "open",
+      "x": 1305,
+      "y": 627,
+      "width": 414,
+      "size": 36,
+      "tone": "flow"
+    },
+    {
+      "id": "legend",
+      "x": 774,
+      "y": 739,
+      "width": 390,
+      "size": 33,
+      "tone": "ink"
+    },
+    {
+      "id": "summary",
+      "x": 1305,
+      "y": 739,
+      "width": 450,
+      "size": 33,
+      "tone": "ink"
+    },
+    {
+      "id": "lesson",
+      "x": 800,
+      "y": 842,
+      "width": 1460,
+      "size": 42,
       "tone": "note"
     }
   ],
@@ -45,16 +177,16 @@
       "to": "review",
       "points": [
         [
-          329,
-          388
+          310,
+          396
         ],
         [
-          424,
-          313
+          403,
+          339
         ],
         [
-          583,
-          397
+          517,
+          395
         ]
       ]
     },
@@ -63,21 +195,28 @@
       "to": "grow",
       "points": [
         [
-          804,
-          466
+          1008,
+          480
         ],
         [
-          869,
-          379
+          1038,
+          462
         ],
         [
-          956,
-          409
+          1069,
+          480
         ]
       ]
     }
   ],
-  "avoid": [],
+  "avoid": [
+    [
+      53,
+      384,
+      289,
+      626
+    ]
+  ],
   "face": {
     "variant": "curious",
     "x": 416.73,

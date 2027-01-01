@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 — Release candidate
+
+- Ask everyday or technical questions in your own words. Near starts with the question, adapts the depth and uses analogies only when helpful. It asks for missing details when they would change the answer.
+- See original illustrations for substantive explanations where tools permit. Near should demonstrate a step or direct attention to the key detail. Two new examples cover AI at work and summarizing meeting notes.
+- Open verified PNG and editable SVG links or build a self-contained offline HTML preview from local PNGs. Optional export steps should stay within existing permissions.
+- Render curly double quotes in handwritten labels without a system font.
+- Find installation guidance, activation troubleshooting and a broader test plan. Automatic selection and inline image display still depend on the host.
+
 ## 1.0.0 — First public edition
 
 - Use one Agent Skills package with Claude Code, Codex, Cursor, Windsurf, Gemini CLI or Claude.ai. The installation guide covers CLI, manual and web setup.
