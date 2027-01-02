@@ -1,6 +1,6 @@
 # Three checks for your agent
 
-Keep these explicit checks. Separately run the [ordinary explanation and delivery cases](tests/explanation-cases.md) to measure automatic selection, generation and presentation. Finish with the [14-category sweep](tests/explanation-cases.md#final-category-sweep) on the final candidate.
+Keep these explicit checks. Separately run the [ordinary explanation and delivery cases](tests/explanation-cases.md) to measure automatic selection, generation and presentation. Run the [14-category sweep](tests/explanation-cases.md#final-category-sweep) on the fresh v1.1.1 candidate.
 
 1. Follow the [installation guide](README.md) for your agent. Allow code execution in an approved workspace. In a new session ask “Use Near Explainer to verify the package and explain whether AI could take my job using the included drawing of Near at the support inbox. Let the topic choose the style.” Expect One-Idea Visual Metaphors, six portable checks and a labeled drawing identified as a reused example. If tools are unavailable, expect a clear limitation.
 2. In a fresh chat ask “Use Near Explainer to map the local dependencies of scripts/render/scene.mjs. Use Structural Visual Logic. Show Near connecting the files, include the complete Mermaid diagram and cite each import.” Expect Codebase mode, five files and six edges. The illustration highlights two edges. There is no direct import from scene.mjs to ink/alphabet.mjs. Full verification requires a trusted TypeScript compiler.

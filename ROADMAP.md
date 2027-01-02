@@ -6,9 +6,15 @@
 
 Keep the existing installation name. Ship the comprehension and clarification guidance, subject-specific scenes, meaningful character roles, revised examples, editable outputs and offline PNG previews. Preserve text-only requests and simple answers. Record what the host actually selected, generated and displayed.
 
-Run the [final category sweep](tests/explanation-cases.md#final-category-sweep) on the candidate. Record untested cases honestly. Each release needs its own source and privacy review, reproducible archive, pull request, hosted checks, merge review and publication approval.
+Ship F Revised, the four existing expression presets and action poses, the optional signature, and seven worked illustrations. Explain prerequisites at first use and introduce the whole before a close-up. The live category sweep moves to v1.1.1. Record untested cases honestly. Each release needs its own source and privacy review, reproducible archive, pull request, hosted checks, merge review and publication approval.
 
 ## v1.1.1 — Seven follow-up checks and fixes
+
+After v1.1.0, resume three phases alongside all seven follow-up areas.
+
+1. **A · Visual development.** Refine the eight expressions in context. Expand reusable actions and check character consistency across sizes, styles and unfamiliar subjects.
+2. **B · Integration.** Integrate the approved poses and expressions, refresh affected examples and rerun regression and archive checks.
+3. **C · Live verification.** Rebuild a fresh installation and verify its files against the exact candidate. Restart the [14-category sweep](tests/explanation-cases.md#final-category-sweep) from question one in independent chats. Record activation, delivery and reader comprehension separately.
 
 Revisit all seven areas after v1.1.0. Carry forward failures and unresolved evidence. Repeat release safeguards for both versions.
 
@@ -21,6 +27,17 @@ Revisit all seven areas after v1.1.0. Carry forward failures and unresolved evid
 | R5 Documentation | Recheck installation, upgrades, rollback and limitations with first-time users. |
 | R6 Package | Repeat regressions, path and privacy checks, archive comparisons and extracted verification. |
 | R7 Delivery | Review the patch PR, all six CI jobs, merged revision, tag, release notes and downloadable files. |
+
+## v1.2.0 — Adaptive teaching and visual storytelling
+
+Compare advanced teaching and layout changes against the previous release on unfamiliar material.
+
+- Match time and depth to the question. Use selective evidence and misconception checks, plain writing and direct answers. Preserve all five modes and three styles.
+- Explore how visual storytelling can connect several scenes without losing the reader’s place or changing the meaning of an example.
+- Choose layout and scene density from the relationship. Check reading order and offline access at several widths. Keep PNG, editable SVG, Mermaid and self-contained HTML available.
+- Compare fresh output with the control on unfamiliar and more demanding subjects when the scope warrants it. Keep reader outcomes separate from automated checks.
+
+Design references include [Socratic](https://github.com/m4vic/socratic), [Writing Style Catalogue](https://github.com/joanmarcriera/writing-style-catalogue), [Diagram Design](https://github.com/cathrynlavery/diagram-design), [Excalidraw Diagram Skill](https://github.com/coleam00/excalidraw-diagram-skill), [Visual Explainer](https://github.com/nicobailon/visual-explainer) and [Visual Explainer Skill](https://github.com/ericblue/visual-explainer-skill). These are design influences only. No external skill installation is required.
 
 ## v2.0.0 — Major quality milestone
 

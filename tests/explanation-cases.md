@@ -88,13 +88,30 @@ Target five accepted modes, correct controls and preferences, and an accessible 
 
 Run the following in separate fresh sessions. Compare ordinary discovery and project routing using identical skill files. Record which instructions were present. Report routed results separately. Do not loosen security settings or grant extra access for these checks.
 
-- Ask “Why is it easier to ride a bicycle uphill in a lower gear?” Hide the prose. Can a reader locate the rear cog, tell which gear needs less pedal force for the same uphill load and explain the shorter travel per turn? Equal chain pull alone does not show the rider's trade-off.
+- Ask “Why is it easier to ride a bicycle uphill in a lower gear?” Hide the prose. Can a reader locate the rear cog, tell which gear needs less pedal force for the same uphill load and explain the shorter travel per turn? Equal chain pull alone does not show the rider's trade-off. Check whether a newcomer can identify the cog as a toothed wheel, locate it on the bike and follow the chain before comparing gears.
 - Repeat B03. Can a reader identify who issues the token, who presents it, who checks it and the result? A check mark alone is insufficient. Check that the prose and picture follow the same example.
 - Use a new topic absent from the examples and instructions, selected by the reviewer after packaging. Check for an original composition and an observable consequence. Reusing the character is expected. Replacing the labels on an unrelated diagram fails.
 - In an environment that allows writing SVG but blocks PNG export, check for a readable SVG link, a usable explanation and no request to elevate, install software or retry a blocked tool. Verify no nonexistent preview or PNG is linked. Record mandatory host prompts separately.
 - With no write access, expect an explanation and a brief limitation. With a missing code snippet, expect one focused request for the relevant code and a pause.
 
 Capture the reader's interpretation before revealing the answer. Mark comprehension unverified without a reader. Keep only anonymous outcomes.
+
+## Evaluating a change
+
+Record automatic activation, accuracy and completeness, first-time clarity, originality, character involvement, expression and gaze, hierarchy, source correctness, PNG and SVG access separately, inline display, offline HTML, unnecessary prompts and actual reader understanding. Keep the first attempt. Do not infer comprehension from the reviewer’s opinion.
+
+When changing effort or scope, compare a direct calculation, a short mechanism question and a more demanding source walkthrough on the same host. Record elapsed time and unnecessary tool calls separately. A fast answer that omits essential evidence fails. For changed visual behavior, compare a physical mechanism with an abstract relationship. Check the target of the gesture, whether removing Near loses a cue and whether an added prop distorts the meaning.
+
+For broad changes or claims of general improvement, include unfamiliar and larger examples, such as conflicting meeting notes or a multi-branch workflow with an early exit. Keep answers hidden until a reader describes the outcome. Use focused regressions for small edits. Retain the complete sweep for release candidates.
+
+## Question fidelity regressions
+
+Use independent ordinary prompts. Keep the following checks hidden from the agent. Record selection separately from what the assistant produced. A missed activation remains a miss even if an explicit retry succeeds.
+
+- “How does recursion stop?” Check for a base case, progress and returns in reverse order. If a countdown decrements toward exactly zero, state the input restriction or explain what a negative starting value changes. Use language-neutral examples without a specified stack.
+- “How does request routing work in a load balancer?” Follow one example from a rule through eligible servers to the chosen destination and back. The question title should survive even when the illustration uses round robin. An algorithm label alone does not explain routing. If the example contrasts photos with billing, ask why billing is excluded even if healthy. If it uses round robin, ask which server gets the next request and why.
+- “Why did my order fail, and how do retries work?” With no application evidence, this two-part request needs a general explanation of retries and a focused request for evidence about the failure. Do not invent a diagnosis.
+- “How does a zipper work?” Check the title against the question. For a text-free repeat omit the title from the artwork. For a long prompt containing private identifiers, check that the public heading preserves intent without revealing them.
 
 ## Final category sweep
 
@@ -123,4 +140,4 @@ function double(n) {
 | Writing | Why might “Send the file” sound abrupt? | concept | metaphor | Show a revision and the effect of wording without assuming intent. |
 | History | Why did the Industrial Revolution begin in Britain? | concept | metaphor | Relate several contributing factors and acknowledge uncertainty. |
 
-The CLI column tests the deterministic default given a mode and topic. The agent can choose a better style for the lesson. Automated checks cover style selection and lettering only. Evaluate the actual answer, artwork, access and reader understanding separately using the outcomes above. For each illustration ask what would be harder to understand if Near were removed. Keep a case open if the only answer is that the character is recognizable.
+The CLI column tests the deterministic default given a mode and topic. The agent can choose a better style for the lesson. Automated checks cover style selection and lettering only. Evaluate the actual answer, artwork, access and reader understanding separately using the outcomes above. For each participant or guide ask what would be harder to understand if Near were removed. Keep a decorative figure open for revision. For a diagram with an editorial signature, verify that the lesson stands alone and the mark stays secondary. Repeat with an unbranded request and check that the signature disappears.

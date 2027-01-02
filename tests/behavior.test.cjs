@@ -140,3 +140,57 @@ for(const [category,topic,mode,expected] of sweep){
     assert(extent[0]>=60 && extent[2]<=1540 && extent[1]>0 && extent[3]<150);
   });
 }
+
+test("routine questions skip extra planning and difficult questions use selective checks",()=>{
+  assert.match(skill,/skip the drawing workflow/i);
+  assert.match(skill,/short question can still need an explanation/i);
+  assert.match(read("references/teaching.md"),/stop when/i);
+});
+test("a teaching role is required while contact and props are conditional",()=>{
+  const guide=read("references/drawing.md");
+  for(const field of ["Character Role:", "Expression + Gaze:"]) assert(guide.includes(field));
+  assert.match(guide,/contact and props are optional/i);
+  assert.match(read("references/review.md"),/false cause/i);
+});
+
+test("each part of the request survives the evidence and scope checks",()=>{
+  const core=skill.split("## Draw Near")[0];
+  assert.match(core,/each requested outcome/i);
+  assert.match(core,/separate supplied facts from inferences/i);
+  assert.match(core,/check the reasoning and any exception/i);
+  assert.match(core,/unanswered parts/i);
+});
+test("the primary heading preserves the question and the scene explains the answer",()=>{
+  assert.match(skill,/original question as the primary illustration title/i);
+  assert.match(skill,/private details/i);
+  const review=read("references/review.md");
+  assert.match(review,/same example across prose, artwork and caption/i);
+  assert.match(review,/why the selected option follows/i);
+});
+test("fresh evaluations distinguish a broad question from a single example",()=>{
+  const cases=read("tests/explanation-cases.md");
+  for(const cue of ["negative starting value","eligible servers","question title","two-part request"])
+    assert(cases.includes(cue),cue);
+});
+
+test("readers can locate and understand a part before a close-up relies on it",()=>{
+  assert.match(skill,/before zooming in/i);
+  assert.match(skill,/at first use/i);
+  assert.match(skill,/sequence of illustrations/i);
+  assert.match(read("references/review.md"),/why each part matters/i);
+});
+test("choose a role per scene and keep optional branding subordinate",()=>{
+  const draw=read("references/drawing.md");
+  for(const role of ["active participant","visual guide","editorial signature"]){
+    assert(skill.toLowerCase().includes(role),role);
+    assert(draw.toLowerCase().includes(role),role);
+  }
+  assert.match(draw,/top left/i);
+  assert.match(draw,/unbranded/i);
+  assert.match(read("references/review.md"),/signature alone/i);
+});
+test("fresh readers must predict an outcome and explain excluded choices",()=>{
+  const cases=read("tests/explanation-cases.md");
+  for(const cue of ["toothed wheel","why billing","next request","unbranded"])
+    assert(cases.toLowerCase().includes(cue),cue);
+});

@@ -68,6 +68,15 @@ Near can use a concrete example, walk through a sequence or map relationships. T
 
 [See a full comic about how an API works](assets/api.png) · [Explore the five explanation modes](SKILL.md)
 
+## Follow a mechanism
+
+Start with [the whole bicycle](examples/lessons/bike-1.png). Find the rear cog, the toothed wheel that the chain wraps around. Then follow [the moving chain](examples/lessons/bike-2.png) and [compare two gears](examples/lessons/bike-3.png). The larger cog lets you push less hard, but you pedal more times over the same distance.
+
+- [Push button](examples/lessons/button.png) and [zipper](examples/lessons/zipper.png) show how a hand movement changes the mechanism.
+- [Request routing](examples/lessons/route-1.png) shows why a healthy billing server can still be the wrong destination for a photo. [Round robin](examples/lessons/route-2.png) shows one way to share requests among eligible servers.
+
+Each picture has an editable SVG beside the PNG. See the [character master](assets/near-f2.svg) and [drawing guide](references/drawing.md) for creating your own scenes.
+
 ## What you get
 
 - **Illustrations** in editable SVG and PNG where supported. Annotated drawings include editable labels, arrows and source files. Handwritten lettering needs no system fonts.

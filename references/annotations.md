@@ -47,7 +47,7 @@ Use a non-interlaced 8-bit RGB or RGBA base PNG at 16:9 up to 16 megapixels. Pre
 
 The original pen alphabet covers printable ASCII, curly apostrophe and double quotes, middle dot, en and em dashes, and left and right arrows. Unknown characters stop export. Preserve exact unsupported identifiers in a written key with a numbered reference in the picture. Never transliterate a technical identifier without permission. No platform font or fallback is used.
 
-Add an optional face object at the top level of the layout only when the artwork has an empty face. For example, use {"face":{"variant":"happy","x":226.36,"y":460.45,"scale":1.125,"angle":-14}} on the bundled concept plate. Coordinates locate the midpoint of the eyes. The variants are curious, happy, confused and focused. Omit variant for focused. Set simple to true to remove brow detail. Below scale 0.8 this happens automatically. Use scale 0.45 to 4 and angle within ±35 degrees. Check the fit visually. Omit face entirely for artwork with an existing expression. The labels overlay includes any face strokes.
+Add an optional face object at the top level of the layout only when the artwork has an empty face. For example, use {"face":{"variant":"happy","x":226.36,"y":460.45,"scale":1.125,"angle":-14}} on the bundled concept plate. Coordinates locate the midpoint of the eyes. The variants are curious, happy, confused and focused. Omit variant for focused. Set simple to true to remove brow detail. Below scale 0.8 this happens automatically. Compact faces keep their distinct eye or mouth cues. Use scale 0.45 to 4 and angle within ±35 degrees. Check the fit visually. Omit face entirely for artwork with an existing expression. The labels overlay includes any face strokes.
 
 ## Style and clearance
 

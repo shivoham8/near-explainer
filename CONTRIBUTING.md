@@ -53,7 +53,7 @@ Run the [fresh-chat cases](tests/explanation-cases.md) with an isolated candidat
 
 ## Release review
 
-Use the [version plan](ROADMAP.md) and the [category sweep](tests/explanation-cases.md#final-category-sweep). Keep the package identifier `near-explainer`. Compare an ordinary installation with optional project guidance in separate sessions. A generated illustration in one control session and successful routed sessions show that both paths can work. They do not establish a reliable activation rate.
+Follow the [version plan](ROADMAP.md). The [category sweep](tests/explanation-cases.md#final-category-sweep) is scheduled for v1.1.1. Do not report it as evidence for v1.1.0. Keep the package identifier `near-explainer`. Compare an ordinary installation with optional project guidance in separate sessions. A generated illustration in one control session and successful routed sessions show that both paths can work. They do not establish a reliable activation rate.
 
 Before tagging, review the exact diff, verify the extracted archive, compare two independent builds and check the six hosted jobs on the proposed revision. Rebuild from the merged commit and repeat the archive checks. Update the changelog status at release time. Use a new tag and asset, preserving earlier releases.
 
