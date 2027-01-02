@@ -52,14 +52,18 @@ function verify(args) {
       assert(!target.startsWith("..")&&fs.existsSync(path.join(root,target)),"Missing resource "+link);
     }
   }
-  const {near,head,poses}=require("./render/near.mjs");
+  const {near,head,poses,rest,signature,doc,g}=require("./render/near.mjs");
   const {apiExample}=require("./render/api.mjs");
   const {variants}=require("./render/expressions.mjs");
+  assert.equal(text("assets/near-f2.svg"),doc(640,720,g(rest(),320,231,2.42),"Near-F2 / Near"),"Resting master changed");
+  assert(text("assets/character.svg").includes(rest()),"Resting reference changed");
+  assert(text("assets/signature.svg").includes(signature()),"Signature changed");
+  assert(text("assets/banner.svg").includes(near("wave","happy")),"Banner changed");
   assert.equal(text("assets/api.svg").replaceAll("\r\n","\n"),apiExample(),"API comic changed");
   assert(text("assets/character.svg").includes(near("wave","curious")),"Reference pose changed");
   for(const v of variants)assert(text("assets/"+v+".svg").includes(head(v)),"Face changed: "+v);
   for(const p of poses)assert(text("assets/pose-"+p+".svg").includes(near(p,null)),"Pose changed: "+p);
-  for(const key of ["character","api",...variants,...poses.map(p=>"pose-"+p)])decode(bytes("assets/"+key+".png"));
+  for(const key of ["character","api","signature","near-f2","banner",...variants,...poses.map(p=>"pose-"+p)])decode(bytes("assets/"+key+".png"));
   for(const name of samples){
     const layout=json("examples/"+name+".json"), brief=json("examples/"+layout.brief);
     const dir="examples/results/"+name+"/";

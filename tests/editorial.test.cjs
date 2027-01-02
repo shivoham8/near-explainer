@@ -153,3 +153,33 @@ test("all four blank poses keep a clear margin on every side",()=>{
     assert(ink>30000,name+" missing silhouette");
   }
 });
+
+test("F Revised is the exact resting master and the basis of every pose",()=>{
+  const {createHash}=require("node:crypto");
+  const {rest,doc,g,signature}=require("../scripts/render/near.mjs");
+  const master=read("assets/near-f2.svg");
+  assert.equal(createHash("sha256").update(master).digest("hex"),
+    "82234b1e31adaecc6535fe3ec6a8a0b08783d90d6021a0de60d909caee808c5a");
+  assert.equal(doc(640,720,g(rest(),320,231,2.42),"Near-F2 / Near"),master.toString());
+  assert(read("assets/character.svg").toString().includes(rest()));
+  assert(read("assets/signature.svg").toString().includes(signature()));
+  for(const pose of poses){
+    const figure=near(pose,null);
+    assert(figure.includes(head(null)));
+    assert(figure.includes("scale(0.87 1)"));
+    assert(figure.includes("M-20 100 Q-15 94 -5 93"));
+    assert(!figure.includes("M-9 93L13 85"));
+  }
+});
+
+test("teaching examples ship as matching-size PNGs and editable path drawings",()=>{
+  for(const name of ["button","zipper","bike-1","bike-2","bike-3","route-1","route-2"]){
+    const base="examples/lessons/"+name;
+    const {w,h}=decode(read(base+".png"));
+    const vector=read(base+".svg").toString();
+    assert(vector.includes('viewBox="0 0 '+w+' '+h+'"'));
+    assert.match(vector,/<title>[^<]+<\/title>/);
+    assert.doesNotMatch(vector,/<image\b|<script\b|<text\b/);
+    if(["bike-2","route-2"].includes(name)) assert(vector.includes('id="signature"'));
+  }
+});

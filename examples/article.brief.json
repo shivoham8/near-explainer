@@ -4,26 +4,77 @@
     "read": {
       "text": "Read a page",
       "anchor": [
-        211,
-        381
+        180,
+        504
       ]
     },
     "review": {
-      "text": "Revisit your notes",
+      "text": "Meeting notes",
       "anchor": [
-        683,
-        496
+        777,
+        480
       ]
     },
     "grow": {
-      "text": "Ideas grow",
+      "text": "Short summary",
       "anchor": [
-        1172,
-        309
+        1310,
+        514
       ]
     },
-    "time": {
-      "text": "A little each day"
+    "title": {
+      "text": "How do I summarize meeting notes?"
+    },
+    "sub": {
+      "text": "Keep the decision, who will do what, and by when. Flag anything still open."
+    },
+    "label": {
+      "text": "Highlight"
+    },
+    "desc": {
+      "text": "Find the facts"
+    },
+    "desc2": {
+      "text": "people need"
+    },
+    "desc3": {
+      "text": "to act on."
+    },
+    "line1": {
+      "text": "We talked about fonts."
+    },
+    "line2": {
+      "text": "We chose the blue logo."
+    },
+    "line3": {
+      "text": "Sam will send the file"
+    },
+    "line4": {
+      "text": "by Friday. No one set"
+    },
+    "line5": {
+      "text": "a launch date."
+    },
+    "decision": {
+      "text": "Decision: Blue logo"
+    },
+    "owner": {
+      "text": "Sam sends the file"
+    },
+    "deadline": {
+      "text": "by Friday."
+    },
+    "open": {
+      "text": "Launch date: Open"
+    },
+    "legend": {
+      "text": "Discussion"
+    },
+    "summary": {
+      "text": "Decision and next step"
+    },
+    "lesson": {
+      "text": "Friday is the deadline for the file. The launch date is still unknown."
     }
   },
   "edges": [
@@ -36,5 +87,5 @@
       "to": "grow"
     }
   ],
-  "topic": "Reviewing notes"
+  "topic": "Summarizing meeting notes"
 }

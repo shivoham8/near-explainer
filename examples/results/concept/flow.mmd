@@ -1,4 +1,7 @@
 flowchart TD
-  A["Request a book"] --> B{"Copy in cache?"}
-  B -->|Yes| C["Use the nearby copy"]
-  B -->|No| D["Fetch from the collection"]
+  A["List your tasks"] --> B["Draft a reply with AI"]
+  B --> C["Check the facts against the order and refund policy"]
+  C --> D{"Is the promised refund correct?"}
+  D -->|No| E["Correct the draft or ask for help"]
+  E --> C
+  D -->|Yes| F["Agent approves and sends the reply"]

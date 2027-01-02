@@ -131,3 +131,11 @@ test("SVG verification rejects corrupt embedded PNGs",()=>{
   });
   assert.throws(()=>verifySvg(a,broken,"art"),/checksum/);
 });
+
+test("small faces keep different eye or mouth cues for every preset",()=>{
+  for(const options of [{scale:.45},{simple:true}]){
+    const faces=variants.map(variant=>expression({x:120,y:90,variant,...options}));
+    assert.equal(new Set(faces.map(face=>JSON.stringify(face))).size,variants.length);
+    for(const face of faces) assert.equal(face.length,2);
+  }
+});

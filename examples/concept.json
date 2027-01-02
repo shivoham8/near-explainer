@@ -4,71 +4,171 @@
   "labels": [
     {
       "id": "request",
-      "x": 251,
-      "y": 235,
-      "width": 343,
-      "size": 44,
-      "angle": -3,
+      "x": 330,
+      "y": 267,
+      "width": 480,
+      "size": 43,
       "tone": "ink"
     },
     {
-      "id": "cache",
-      "x": 617,
-      "y": 229,
-      "width": 257,
-      "size": 50,
-      "angle": -2,
-      "tone": "ink"
-    },
-    {
-      "id": "near",
-      "x": 550,
-      "y": 727,
-      "width": 413,
-      "size": 41,
-      "angle": -2,
+      "id": "name",
+      "x": 417,
+      "y": 594,
+      "width": 122,
+      "size": 37,
       "tone": "note"
     },
     {
-      "id": "shelf",
-      "x": 1272,
-      "y": 208,
-      "width": 375,
-      "size": 44,
-      "angle": 1,
+      "id": "task",
+      "x": 458,
+      "y": 717,
+      "width": 378,
+      "size": 36,
+      "tone": "note"
+    },
+    {
+      "id": "title",
+      "x": 800,
+      "y": 90,
+      "width": 1470,
+      "size": 67,
       "tone": "ink"
     },
     {
-      "id": "skip",
-      "x": 1277,
-      "y": 695,
-      "width": 355,
-      "size": 43,
-      "angle": -3,
+      "id": "intro",
+      "x": 800,
+      "y": 155,
+      "width": 1490,
+      "size": 36,
+      "tone": "ink"
+    },
+    {
+      "id": "list",
+      "x": 1210,
+      "y": 257,
+      "width": 645,
+      "size": 44,
+      "tone": "flow"
+    },
+    {
+      "id": "listA",
+      "x": 1210,
+      "y": 312,
+      "width": 645,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "listB",
+      "x": 1210,
+      "y": 362,
+      "width": 645,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "draft",
+      "x": 1210,
+      "y": 447,
+      "width": 645,
+      "size": 44,
+      "tone": "note"
+    },
+    {
+      "id": "draftA",
+      "x": 1210,
+      "y": 501,
+      "width": 645,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "draftB",
+      "x": 1210,
+      "y": 552,
+      "width": 645,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "check",
+      "x": 1210,
+      "y": 635,
+      "width": 645,
+      "size": 44,
+      "tone": "note"
+    },
+    {
+      "id": "checkA",
+      "x": 1210,
+      "y": 690,
+      "width": 645,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "checkB",
+      "x": 1210,
+      "y": 741,
+      "width": 645,
+      "size": 34,
+      "tone": "ink"
+    },
+    {
+      "id": "result",
+      "x": 800,
+      "y": 837,
+      "width": 1490,
+      "size": 41,
       "tone": "note"
     }
   ],
   "arrows": [
     {
       "from": "request",
-      "to": "cache",
+      "to": "task",
       "points": [
         [
+          262,
+          351
+        ],
+        [
           325,
-          342
+          331
         ],
         [
-          375,
-          288
-        ],
-        [
-          467,
-          332
+          402,
+          362
         ]
       ]
     }
   ],
-  "avoid": [],
+  "avoid": [
+    [
+      354,
+      404,
+      628,
+      540
+    ],
+    [
+      710,
+      239,
+      861,
+      364
+    ],
+    [
+      722,
+      424,
+      860,
+      555
+    ],
+    [
+      724,
+      602,
+      860,
+      739
+    ]
+  ],
   "face": {
     "variant": "happy",
     "x": 226.36,
@@ -79,7 +179,7 @@
   "character": [
     119,
     364,
-    355,
+    348,
     669
   ],
   "callout": "request"

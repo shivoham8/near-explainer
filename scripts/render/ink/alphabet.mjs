@@ -88,3 +88,5 @@ letters["’"]=letters["'"];
 letters["–"]=[12,"M1 9L11 9"];
 letters["—"]=[17,"M1 9L16 9"];
 letters["·"]=[5,"M2 8L2.2 8.3"];
+letters["“"]=[7,"M3 0Q1 1 1 4L2 4M7 0Q5 1 5 4L6 4"];
+letters["”"]=[7,"M1 0L2 0Q2 3 0 4M5 0L6 0Q6 3 4 4"];
